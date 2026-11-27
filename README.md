@@ -1,10 +1,9 @@
-<div align="center">
-
-  <img src="docs/assets/gituby-banner.png" alt="Gituby — baúl de enlaces de escritorio" width="100%">
-
+<div>
   <h1>Gituby</h1>
+  ---
   <p><strong>Tu baúl personal de repositorios y enlaces Git.</strong></p>
   <p>Guarda, organiza y encuentra tus repositorios desde una aplicación de escritorio.</p>
+  <img src="docs/assets/gituby-banner.png" alt="Gituby — baúl de enlaces de escritorio" width="100%">
 
   <p>
     <img src="https://img.shields.io/badge/Vue-3-42b883?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3">
