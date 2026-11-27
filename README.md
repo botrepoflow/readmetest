@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="docs/assets/gituby-banner.png" alt="Gituby — baúl de enlaces de escritorio" width="100%">
+  <img src="docs/assets/gituby-banner.jpg" alt="Gituby — baúl de enlaces de escritorio" width="100%">
 
   <h1>Gituby</h1>
   <p><strong>Tu baúl personal de repositorios y enlaces Git.</strong></p>
